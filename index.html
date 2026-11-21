@@ -8,8 +8,12 @@
       name="description"
       content="Короткі дихальні вправи та анонімна психологічна самодопомога без реєстрації."
     />
+    <link rel="icon" href="assets/images/logo_1.webp" type="image/webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <link rel="dns-prefetch" href="//images.pexels.com" />
     <link
       rel="preload"
       as="image"
@@ -25,7 +29,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       media="print"
-      onload="this.media='all'"
+      onload="this.media = 'all'"
     />
     <noscript>
       <link
@@ -49,9 +53,7 @@
     <a class="skip-link" href="#main">Перейти до змісту</a>
     <div class="page-shell">
       <header class="header">
-        <div
-          class="header-inner container"
-        >
+        <div class="header-inner container">
           <a
             href="#top"
             aria-label="BreatheIn — головна сторінка"
@@ -64,6 +66,7 @@
                 alt="BreatheIn"
                 width="1024"
                 height="1024"
+                decoding="async"
                 class="logo-img h-11 w-auto md:h-16"
               />
             </picture>
@@ -180,10 +183,12 @@
               <div class="eyebrow">Психологічна самодопомога</div>
               <h1 id="hero-title">Хвилина для себе. Просто зараз.</h1>
               <p>
-                Короткі дихальні вправи та підтримка без зайвих кроків —
-                щоб знайти трохи спокою саме тоді, коли це потрібно.
+                Короткі дихальні вправи та підтримка без зайвих кроків — щоб
+                знайти трохи спокою саме тоді, коли це потрібно.
               </p>
-              <p class="mt-3 min-h-[28px] text-lg font-semibold text-[#2F6F9F]"><span id="typed-text"></span></p>
+              <p class="mt-3 min-h-[28px] text-lg font-semibold text-[#2F6F9F]">
+                <span id="typed-text"></span>
+              </p>
               <div class="hero-actions">
                 <a class="button button-primary" href="#mood"
                   >Обрати свій настрій</a
@@ -203,7 +208,10 @@
             <div class="hero-visual">
               <div class="visual-card">
                 <picture>
-                  <source srcset="assets/images/hero_bg.webp" type="image/webp" />
+                  <source
+                    srcset="assets/images/hero_bg.webp"
+                    type="image/webp"
+                  />
                   <img
                     src="assets/images/hero_bg.png"
                     alt="Дівчина в навушниках сидить у кріслі з чашкою чаю"
@@ -218,7 +226,11 @@
           </div>
         </section>
 
-        <section id="mood" class="mood-section scroll-mt-24" aria-labelledby="mood-title">
+        <section
+          id="mood"
+          class="mood-section scroll-mt-24"
+          aria-labelledby="mood-title"
+        >
           <div class="mood-layout container">
             <div class="section-heading block-heading">
               <h2 id="mood-title">Як ви себе відчуваєте зараз?</h2>
@@ -229,41 +241,82 @@
 
             <ul class="mood-grid" aria-label="Вибір настрою">
               <li>
-                <button type="button" class="mood-card" data-mood="Тривога" aria-pressed="false">
+                <button
+                  type="button"
+                  class="mood-card"
+                  data-mood="Тривога"
+                  aria-pressed="false"
+                >
                   Тривога
                 </button>
               </li>
               <li>
-                <button type="button" class="mood-card" data-mood="Втома" aria-pressed="false">
+                <button
+                  type="button"
+                  class="mood-card"
+                  data-mood="Втома"
+                  aria-pressed="false"
+                >
                   Втома
                 </button>
               </li>
               <li>
-                <button type="button" class="mood-card" data-mood="Роздратування" aria-pressed="false">
+                <button
+                  type="button"
+                  class="mood-card"
+                  data-mood="Роздратування"
+                  aria-pressed="false"
+                >
                   Роздратування
                 </button>
               </li>
               <li>
-                <button type="button" class="mood-card" data-mood="Сум" aria-pressed="false">
+                <button
+                  type="button"
+                  class="mood-card"
+                  data-mood="Сум"
+                  aria-pressed="false"
+                >
                   Сум
                 </button>
               </li>
               <li>
-                <button type="button" class="mood-card" data-mood="Спокій" aria-pressed="false">
+                <button
+                  type="button"
+                  class="mood-card"
+                  data-mood="Спокій"
+                  aria-pressed="false"
+                >
                   Спокій
                 </button>
               </li>
             </ul>
 
-            <div id="timer-card" class="exercise-panel scroll-mt-[120px] p-3" aria-labelledby="exercise-name">
+            <div
+              id="timer-card"
+              class="exercise-panel scroll-mt-[120px] p-3"
+              aria-labelledby="exercise-name"
+            >
               <div class="exercise-body gap-1">
-                <h3 id="exercise-name" class="exercise-name">Вправи для спокою</h3>
-                <p id="exercise-message" class="exercise-message min-h-0 text-sm" aria-live="polite">
+                <h3 id="exercise-name" class="exercise-name">
+                  Вправи для спокою
+                </h3>
+                <p
+                  id="exercise-message"
+                  class="exercise-message min-h-0 text-sm"
+                  aria-live="polite"
+                >
                   Оберіть свій стан — і почніть коротку дихальну вправу.
                 </p>
-                <p id="exercise-phase" class="min-h-6 font-medium text-[#2F6F9F]" aria-live="polite"></p>
+                <p
+                  id="exercise-phase"
+                  class="min-h-6 font-medium text-[#2F6F9F]"
+                  aria-live="polite"
+                ></p>
                 <p id="cycle-progress" class="text-sm text-[#5B7285]"></p>
-                <div class="relative flex h-[170px] w-[170px] items-center justify-center">
+                <div
+                  class="relative flex h-[170px] w-[170px] items-center justify-center"
+                >
                   <div
                     id="breathing-circle"
                     class="breathing-circle scale-90 transition-transform ease-in-out duration-[4000ms] duration-[6000ms] duration-[7000ms] duration-[8000ms]"
@@ -280,11 +333,19 @@
                     ></span>
                   </div>
                 </div>
-                <p id="exercise-hint" class="hidden max-w-xs text-center text-sm text-[#5B7285]">
+                <p
+                  id="exercise-hint"
+                  class="hidden max-w-xs text-center text-sm text-[#5B7285]"
+                >
                   Поклади руку на живіт, відчуй, як він піднімається
                 </p>
                 <time class="timer" datetime="PT1M" role="timer">01:00</time>
-                <button type="button" class="button button-secondary" id="timer-start" disabled>
+                <button
+                  type="button"
+                  class="button button-secondary"
+                  id="timer-start"
+                  disabled
+                >
                   Пауза
                 </button>
               </div>
@@ -334,7 +395,14 @@
               <li>
                 <article class="info-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/support.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/support.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <h3>Миттєва підтримка</h3>
                   <p>
@@ -367,7 +435,14 @@
               <li>
                 <article class="info-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/privacy.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/privacy.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <h3>Повна анонімність</h3>
                   <p>
@@ -380,7 +455,11 @@
           </div>
         </section>
 
-        <section id="exercises" class="services" aria-labelledby="exercises-title">
+        <section
+          id="exercises"
+          class="services"
+          aria-labelledby="exercises-title"
+        >
           <div class="container">
             <div class="section-heading">
               <h2 id="exercises-title">Вправи для спокою</h2>
@@ -390,64 +469,103 @@
               <li>
                 <article class="info-card service-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/breathing.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/breathing.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <p class="service-duration">60 секунд</p>
                   <h3>Дихання 4-7-8</h3>
-                  <p>
-                    Знижує тривогу та повертає спокій.
-                  </p>
-                  <a class="button button-primary" href="#mood">Обрати настрій</a>
+                  <p>Знижує тривогу та повертає спокій.</p>
+                  <a class="button button-primary" href="#mood"
+                    >Обрати настрій</a
+                  >
                 </article>
               </li>
 
               <li>
                 <article class="info-card service-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/breathing.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/breathing.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <p class="service-duration">90 секунд</p>
                   <h3>Квадратне дихання</h3>
-                  <p>
-                    Рівний ритм допомагає зосередитись.
-                  </p>
-                  <a class="button button-primary" href="#mood">Обрати настрій</a>
+                  <p>Рівний ритм допомагає зосередитись.</p>
+                  <a class="button button-primary" href="#mood"
+                    >Обрати настрій</a
+                  >
                 </article>
               </li>
 
               <li>
                 <article class="info-card service-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/support.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/support.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <p class="service-duration">60 секунд</p>
                   <h3>Довгий видих</h3>
-                  <p>
-                    М'яко знімає напругу й роздратування.
-                  </p>
-                  <a class="button button-primary" href="#mood">Обрати настрій</a>
+                  <p>М'яко знімає напругу й роздратування.</p>
+                  <a class="button button-primary" href="#mood"
+                    >Обрати настрій</a
+                  >
                 </article>
               </li>
               <li>
                 <article class="info-card service-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/breathing.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/breathing.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <p class="service-duration">90 секунд</p>
                   <h3>Дихання животом</h3>
                   <p>Глибоке дихання для розслаблення тіла.</p>
-                  <a class="button button-primary" href="#mood">Обрати настрій</a>
+                  <a class="button button-primary" href="#mood"
+                    >Обрати настрій</a
+                  >
                 </article>
               </li>
               <li>
                 <article class="info-card service-card">
                   <div class="icon-box" aria-hidden="true">
-                    <img src="assets/icons/support.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                    <img
+                      src="assets/icons/support.webp"
+                      alt=""
+                      width="128"
+                      height="128"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </div>
                   <p class="service-duration">60 секунд</p>
                   <h3>Хвилина спокою</h3>
                   <p>Підтримує приємний стан, коли все добре.</p>
-                  <a class="button button-primary" href="#mood">Обрати настрій</a>
+                  <a class="button button-primary" href="#mood"
+                    >Обрати настрій</a
+                  >
                 </article>
               </li>
             </ul>
@@ -457,7 +575,10 @@
         <section id="widget" aria-labelledby="widget-title" class="bg-white">
           <div class="mx-auto max-w-[1200px] px-4 py-16">
             <div class="mb-10 text-center">
-              <h2 id="widget-title" class="text-3xl font-semibold text-[#1F3A4D]">
+              <h2
+                id="widget-title"
+                class="text-3xl font-semibold text-[#1F3A4D]"
+              >
                 Підбери свою вправу
               </h2>
               <p class="mt-3 text-[#5B7285]">
@@ -465,10 +586,15 @@
               </p>
             </div>
 
-            <div class="mx-auto max-w-[720px] rounded-[20px] bg-white p-6 shadow-[0_8px_24px_rgba(47,111,159,0.10)]">
+            <div
+              class="mx-auto max-w-[720px] rounded-[20px] bg-white p-6 shadow-[0_8px_24px_rgba(47,111,159,0.10)]"
+            >
               <div class="space-y-6">
                 <div>
-                  <label for="duration-minutes" class="mb-2 block font-medium text-[#1F3A4D]">
+                  <label
+                    for="duration-minutes"
+                    class="mb-2 block font-medium text-[#1F3A4D]"
+                  >
                     Тривалість вправи, хвилин (1–10)
                   </label>
                   <input
@@ -477,13 +603,21 @@
                     min="1"
                     max="10"
                     required
+                    aria-describedby="error-duration"
                     class="w-full rounded-lg border border-[#8FD1C2] px-4 py-3 text-[#1F3A4D] focus:border-[#2F6F9F] focus:ring-2 focus:ring-[#2F6F9F]"
                   />
-                  <p id="error-duration" role="alert" class="hidden text-red-600"></p>
+                  <p
+                    id="error-duration"
+                    role="alert"
+                    class="hidden text-red-600"
+                  ></p>
                 </div>
 
                 <div>
-                  <label for="goal-select" class="mb-2 block font-medium text-[#1F3A4D]">
+                  <label
+                    for="goal-select"
+                    class="mb-2 block font-medium text-[#1F3A4D]"
+                  >
                     Мета
                   </label>
                   <select
@@ -498,10 +632,15 @@
 
                 <div>
                   <div class="mb-2 flex items-center justify-between gap-4">
-                    <label for="stress-level" class="font-medium text-[#1F3A4D]">
+                    <label
+                      for="stress-level"
+                      class="font-medium text-[#1F3A4D]"
+                    >
                       Рівень стресу
                     </label>
-                    <span id="stress-value" class="font-medium text-[#1F3A4D]">5</span>
+                    <span id="stress-value" class="font-medium text-[#1F3A4D]"
+                      >5</span
+                    >
                   </div>
                   <input
                     type="range"
@@ -524,7 +663,12 @@
                   </label>
                 </div>
 
-                <div id="widget-result" aria-live="polite" class="space-y-3 rounded-lg bg-[#F4F9FC] p-4 text-[#1F3A4D]">
+                <div
+                  id="widget-result"
+                  aria-live="polite"
+                  aria-atomic="true"
+                  class="space-y-3 rounded-lg bg-[#F4F9FC] p-4 text-[#1F3A4D]"
+                >
                   <p class="flex flex-wrap justify-between gap-2">
                     <span>Вправа</span>
                     <span id="result-exercise">—</span>
@@ -558,7 +702,10 @@
         >
           <div class="mx-auto max-w-[1200px] px-4 py-16">
             <div class="mb-10 text-center">
-              <h2 id="gallery-title" class="text-3xl font-semibold text-[#1F3A4D]">
+              <h2
+                id="gallery-title"
+                class="text-3xl font-semibold text-[#1F3A4D]"
+              >
                 Галерея спокою
               </h2>
               <p class="mt-3 text-[#5B7285]">
@@ -568,96 +715,166 @@
             <div class="swiper exercises-swiper">
               <div class="swiper-wrapper">
                 <div class="swiper-slide !h-auto">
-                  <article class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]">
+                  <article
+                    class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]"
+                  >
                     <div class="relative">
                       <img
                         src="https://images.pexels.com/photos/8436678/pexels-photo-8436678.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
                         alt="Жінка практикує дихання для спокою"
+                        width="940"
+                        height="627"
                         class="h-48 w-full object-cover !transition-transform duration-300 group-hover:!scale-105"
                         loading="lazy"
+                        decoding="async"
                       />
-                      <span class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]">60 секунд</span>
+                      <span
+                        class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]"
+                        >60 секунд</span
+                      >
                     </div>
                     <div class="p-6">
-                      <h3 class="text-xl font-semibold text-[#1F3A4D]">Дихання 4-7-8</h3>
-                      <p class="mt-2 text-[#5B7285]">Знижує тривогу та повертає спокій.</p>
+                      <h3 class="text-xl font-semibold text-[#1F3A4D]">
+                        Дихання 4-7-8
+                      </h3>
+                      <p class="mt-2 text-[#5B7285]">
+                        Знижує тривогу та повертає спокій.
+                      </p>
                     </div>
                   </article>
                 </div>
                 <div class="swiper-slide !h-auto">
-                  <article class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]">
+                  <article
+                    class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]"
+                  >
                     <div class="relative">
                       <img
                         src="https://images.pexels.com/photos/35642508/pexels-photo-35642508.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
                         alt="Людина зосереджено дихає на природі"
+                        width="940"
+                        height="627"
                         class="h-48 w-full object-cover !transition-transform duration-300 group-hover:!scale-105"
                         loading="lazy"
+                        decoding="async"
                       />
-                      <span class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]">90 секунд</span>
+                      <span
+                        class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]"
+                        >90 секунд</span
+                      >
                     </div>
                     <div class="p-6">
-                      <h3 class="text-xl font-semibold text-[#1F3A4D]">Квадратне дихання</h3>
-                      <p class="mt-2 text-[#5B7285]">Рівний ритм допомагає зосередитись.</p>
+                      <h3 class="text-xl font-semibold text-[#1F3A4D]">
+                        Квадратне дихання
+                      </h3>
+                      <p class="mt-2 text-[#5B7285]">
+                        Рівний ритм допомагає зосередитись.
+                      </p>
                     </div>
                   </article>
                 </div>
                 <div class="swiper-slide !h-auto">
-                  <article class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]">
+                  <article
+                    class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]"
+                  >
                     <div class="relative">
                       <img
                         src="https://images.pexels.com/photos/16252909/pexels-photo-16252909.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
                         alt="Жінка відпочиває із заплющеними очима"
+                        width="866"
+                        height="650"
                         class="h-48 w-full object-cover !transition-transform duration-300 group-hover:!scale-105"
                         loading="lazy"
+                        decoding="async"
                       />
-                      <span class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]">60 секунд</span>
+                      <span
+                        class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]"
+                        >60 секунд</span
+                      >
                     </div>
                     <div class="p-6">
-                      <h3 class="text-xl font-semibold text-[#1F3A4D]">Довгий видих</h3>
-                      <p class="mt-2 text-[#5B7285]">М'яко знімає напругу й роздратування.</p>
+                      <h3 class="text-xl font-semibold text-[#1F3A4D]">
+                        Довгий видих
+                      </h3>
+                      <p class="mt-2 text-[#5B7285]">
+                        М'яко знімає напругу й роздратування.
+                      </p>
                     </div>
                   </article>
                 </div>
                 <div class="swiper-slide !h-auto">
-                  <article class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]">
+                  <article
+                    class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]"
+                  >
                     <div class="relative">
                       <img
                         src="https://images.pexels.com/photos/8795388/pexels-photo-8795388.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
                         alt="Жінка виконує дихальну вправу сидячи"
+                        width="940"
+                        height="627"
                         class="h-48 w-full object-cover !transition-transform duration-300 group-hover:!scale-105"
                         loading="lazy"
+                        decoding="async"
                       />
-                      <span class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]">90 секунд</span>
+                      <span
+                        class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]"
+                        >90 секунд</span
+                      >
                     </div>
                     <div class="p-6">
-                      <h3 class="text-xl font-semibold text-[#1F3A4D]">Дихання животом</h3>
-                      <p class="mt-2 text-[#5B7285]">Глибоке дихання для розслаблення тіла.</p>
+                      <h3 class="text-xl font-semibold text-[#1F3A4D]">
+                        Дихання животом
+                      </h3>
+                      <p class="mt-2 text-[#5B7285]">
+                        Глибоке дихання для розслаблення тіла.
+                      </p>
                     </div>
                   </article>
                 </div>
                 <div class="swiper-slide !h-auto">
-                  <article class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]">
+                  <article
+                    class="group h-full overflow-hidden rounded-[20px] bg-white shadow-[0_8px_24px_rgba(47,111,159,0.10)] !transition-[transform,box-shadow] duration-300 hover:!-translate-y-1 hover:!shadow-[0_12px_32px_rgba(47,111,159,0.18)]"
+                  >
                     <div class="relative">
                       <img
                         src="https://images.pexels.com/photos/35091109/pexels-photo-35091109.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940"
                         alt="Спокійний відпочинок на природі"
+                        width="940"
+                        height="627"
                         class="h-48 w-full object-cover !transition-transform duration-300 group-hover:!scale-105"
                         loading="lazy"
+                        decoding="async"
                       />
-                      <span class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]">60 секунд</span>
+                      <span
+                        class="absolute left-4 top-4 rounded-full bg-[#8FD1C2] px-4 py-2 text-sm font-semibold text-[#1F3A4D]"
+                        >60 секунд</span
+                      >
                     </div>
                     <div class="p-6">
-                      <h3 class="text-xl font-semibold text-[#1F3A4D]">Хвилина спокою</h3>
-                      <p class="mt-2 text-[#5B7285]">Підтримує приємний стан, коли все добре.</p>
+                      <h3 class="text-xl font-semibold text-[#1F3A4D]">
+                        Хвилина спокою
+                      </h3>
+                      <p class="mt-2 text-[#5B7285]">
+                        Підтримує приємний стан, коли все добре.
+                      </p>
                     </div>
                   </article>
                 </div>
               </div>
             </div>
-            <div class="mt-8 flex items-center justify-center gap-6 text-[#2F6F9F]">
-              <button type="button" class="swiper-button-prev !static" aria-label="Попередній слайд"></button>
+            <div
+              class="mt-8 flex items-center justify-center gap-4 text-[#2F6F9F] sm:gap-6"
+            >
+              <button
+                type="button"
+                class="swiper-button-prev !static"
+                aria-label="Попередній слайд"
+              ></button>
               <div class="swiper-pagination !static"></div>
-              <button type="button" class="swiper-button-next !static" aria-label="Наступний слайд"></button>
+              <button
+                type="button"
+                class="swiper-button-next !static"
+                aria-label="Наступний слайд"
+              ></button>
             </div>
           </div>
         </section>
@@ -669,7 +886,10 @@
         >
           <div class="mx-auto max-w-[1200px] px-4 py-16">
             <div class="mb-10 text-center">
-              <h2 id="photo-gallery-title" class="text-3xl font-semibold text-[#1F3A4D]">
+              <h2
+                id="photo-gallery-title"
+                class="text-3xl font-semibold text-[#1F3A4D]"
+              >
                 Фотогалерея
               </h2>
               <p class="mt-3 text-[#5B7285]">
@@ -686,8 +906,11 @@
                 <img
                   src="https://images.pexels.com/photos/34318765/pexels-photo-34318765.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Спокійна мить для відновлення сил"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
               <a
@@ -699,8 +922,11 @@
                 <img
                   src="https://images.pexels.com/photos/6632925/pexels-photo-6632925.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Практика усвідомленого дихання"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
               <a
@@ -712,8 +938,11 @@
                 <img
                   src="https://images.pexels.com/photos/39312197/pexels-photo-39312197.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Затишний куточок для відпочинку"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
               <a
@@ -725,8 +954,11 @@
                 <img
                   src="https://images.pexels.com/photos/33645145/pexels-photo-33645145.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Пауза на свіжому повітрі"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
               <a
@@ -738,8 +970,11 @@
                 <img
                   src="https://images.pexels.com/photos/9916558/pexels-photo-9916558.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Відпочинок у гармонії з природою"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
               <a
@@ -751,8 +986,11 @@
                 <img
                   src="https://images.pexels.com/photos/8964948/pexels-photo-8964948.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600"
                   alt="Хвилина тиші та спокою"
+                  width="1600"
+                  height="1067"
                   class="h-64 w-full object-cover !transition-transform duration-300 hover:!scale-[1.03]"
                   loading="lazy"
+                  decoding="async"
                 />
               </a>
             </div>
@@ -765,11 +1003,29 @@
             <div class="section-heading">
               <h2 id="media-title">Дихальна вправа за 60 секунд</h2>
               <p class="section-description">
-                Зробіть коротку дихальну паузу, щоб заспокоїтися та відновити рівновагу.
+                Зробіть коротку дихальну паузу, щоб заспокоїтися та відновити
+                рівновагу.
               </p>
             </div>
-            <div class="aspect-video w-full overflow-hidden rounded-[20px] shadow-[0_8px_24px_rgba(47,111,159,0.10)]">
-              <iframe class="h-full w-full" src="https://www.youtube.com/embed/50lbudUDWuU" title="Дихальна вправа для заспокоєння" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div
+              class="aspect-video w-full overflow-hidden rounded-[20px] shadow-[0_8px_24px_rgba(47,111,159,0.10)]"
+            >
+              <iframe
+                class="h-full w-full"
+                src="https://www.youtube.com/embed/50lbudUDWuU"
+                title="Дихальна вправа для заспокоєння"
+                loading="lazy"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
             </div>
           </div>
         </section>
@@ -794,9 +1050,15 @@
 
             <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
               <div class="form-wrapper">
-                <form id="feedbackForm" class="contact-form grid grid-cols-1 gap-4 md:grid-cols-2" novalidate>
+                <form
+                  id="feedbackForm"
+                  class="contact-form grid grid-cols-1 gap-4 md:grid-cols-2"
+                  novalidate
+                >
                   <div class="field min-w-0">
-                    <label class="text-sm !font-medium" for="username">Ім'я</label>
+                    <label class="text-sm !font-medium" for="username"
+                      >Ім'я</label
+                    >
                     <input
                       id="username"
                       name="username"
@@ -810,32 +1072,82 @@
                   </div>
 
                   <div class="field min-w-0">
-                    <label class="text-sm !font-medium" for="email">Емейл</label>
-                    <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError" aria-invalid="false" class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2" />
+                    <label class="text-sm !font-medium" for="email"
+                      >Емейл</label
+                    >
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      aria-describedby="emailError"
+                      aria-invalid="false"
+                      class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"
+                    />
                     <p id="emailError" class="hidden text-sm" role="alert"></p>
                   </div>
 
                   <div class="field col-span-full min-w-0">
-                    <label class="text-sm !font-medium" for="phone">Телефон</label>
-                    <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phoneError" aria-invalid="false" class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2" />
+                    <label class="text-sm !font-medium" for="phone"
+                      >Телефон</label
+                    >
+                    <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      autocomplete="tel"
+                      aria-describedby="phoneError"
+                      aria-invalid="false"
+                      class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"
+                    />
                     <p id="phoneError" class="hidden text-sm" role="alert"></p>
                   </div>
 
                   <div id="user-message" class="field col-span-full min-w-0">
-                    <label class="text-sm !font-medium" for="message">Повідомлення</label>
-                    <textarea id="message" name="message" rows="5" aria-describedby="messageError" aria-invalid="false" class="!min-h-[120px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"></textarea>
-                    <p id="messageError" class="hidden text-sm" role="alert"></p>
+                    <label class="text-sm !font-medium" for="message"
+                      >Повідомлення</label
+                    >
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="5"
+                      aria-describedby="messageError"
+                      aria-invalid="false"
+                      class="!min-h-[120px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"
+                    ></textarea>
+                    <p
+                      id="messageError"
+                      class="hidden text-sm"
+                      role="alert"
+                    ></p>
                   </div>
 
                   <div class="field col-span-full min-w-0">
-                    <label class="checkbox-row flex min-h-[44px] cursor-pointer items-center gap-3 rounded-xl p-2 text-sm !font-medium !text-[#1F3A4D]" for="agreement">
-                      <input id="agreement" name="agreement" type="checkbox" aria-describedby="agreementError" aria-invalid="false" class="!h-5 !min-h-0 !w-5 !shrink-0 !p-0 accent-[#2F6F9F] focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2" />
+                    <label
+                      class="checkbox-row flex min-h-[44px] cursor-pointer items-center gap-3 rounded-xl p-2 text-sm !font-medium !text-[#1F3A4D]"
+                      for="agreement"
+                    >
+                      <input
+                        id="agreement"
+                        name="agreement"
+                        type="checkbox"
+                        aria-describedby="agreementError"
+                        aria-invalid="false"
+                        class="!h-5 !min-h-0 !w-5 !shrink-0 !p-0 accent-[#2F6F9F] focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"
+                      />
                       <span>Я погоджуюсь з політикою конфіденційності</span>
                     </label>
-                    <p id="agreementError" class="hidden text-sm" role="alert"></p>
+                    <p
+                      id="agreementError"
+                      class="hidden text-sm"
+                      role="alert"
+                    ></p>
                   </div>
 
-                  <button type="submit" class="button button-primary col-span-full min-h-[44px] w-full rounded-full bg-[#2F6F9F] transition-colors duration-200 hover:bg-[#245A82] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2">
+                  <button
+                    type="submit"
+                    class="button button-primary col-span-full min-h-[44px] w-full rounded-full bg-[#2F6F9F] transition-colors duration-200 hover:bg-[#245A82] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2"
+                  >
                     Надіслати
                   </button>
                 </form>
@@ -843,22 +1155,32 @@
 
               <!-- MEDIA: Google Map -->
               <figure class="m-0">
-                <div class="aspect-[4/3] w-full overflow-hidden rounded-[20px] shadow-[0_8px_24px_rgba(47,111,159,0.10)]">
-                  <iframe class="h-full w-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1616.5336240285098!2d23.986607763540476!3d49.819246444756175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae79dc43616a5%3A0x5633b744decfde4e!2zNyDQv9GB0LjRhdC-0L3QtdCy0YDQvtC70L7Qs9GW0YfQvdC1INCy0ZbQtNC00ZbQu9C10L3QvdGPINCa0J3QnyDQm9Ce0KAg0JvQntCa0J_Qmw!5e0!3m2!1suk!2sua!4v1793656669503!5m2!1suk!2sua" title="Карта: розташування відділення, Львів" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div
+                  class="aspect-[4/3] w-full overflow-hidden rounded-[20px] shadow-[0_8px_24px_rgba(47,111,159,0.10)]"
+                >
+                  <iframe
+                    class="h-full w-full"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1616.5336240285098!2d23.986607763540476!3d49.819246444756175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae79dc43616a5%3A0x5633b744decfde4e!2zNyDQv9GB0LjRhdC-0L3QtdCy0YDQvtC70L7Qs9GW0YfQvdC1INCy0ZbQtNC00ZbQu9C10L3QvdGPINCa0J3QnyDQm9Ce0KAg0JvQntCa0J_Qmw!5e0!3m2!1suk!2sua!4v1793656669503!5m2!1suk!2sua"
+                    title="Карта: розташування відділення, Львів"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
                 </div>
-                <figcaption class="mt-2 text-sm text-[#5B7285]">Ми на карті Львова</figcaption>
+                <figcaption class="mt-2 text-sm text-[#5B7285]">
+                  Ми на карті Львова
+                </figcaption>
               </figure>
             </div>
           </div>
         </section>
-
       </main>
 
       <footer class="footer bg-[#0F1A24] text-[#F4F9FC]">
-        <div
-          class="container"
-        >
-          <div class="footer-grid grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div class="container">
+          <div
+            class="footer-grid grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4"
+          >
             <div class="footer-brand">
               <a
                 href="#top"
@@ -866,7 +1188,10 @@
                 class="inline-block rounded focus-visible:ring-2 focus-visible:ring-[#8FD1C2] focus-visible:outline-none"
               >
                 <picture>
-                  <source srcset="assets/images/logo_1.webp" type="image/webp" />
+                  <source
+                    srcset="assets/images/logo_1.webp"
+                    type="image/webp"
+                  />
                   <img
                     src="assets/images/logo_1.png"
                     alt="BreatheIn"
@@ -879,7 +1204,8 @@
                 </picture>
               </a>
               <p class="mt-4 max-w-xs text-sm">
-                Анонімна психологічна самодопомога з короткими дихальними вправами.
+                Анонімна психологічна самодопомога з короткими дихальними
+                вправами.
               </p>
             </div>
 
@@ -945,7 +1271,9 @@
             </div>
           </div>
 
-          <div class="footer-bottom mt-8 flex flex-col gap-2 border-t border-white/15 pt-4 text-sm md:flex-row md:justify-between">
+          <div
+            class="footer-bottom mt-8 flex flex-col gap-2 border-t border-white/15 pt-4 text-sm md:flex-row md:justify-between"
+          >
             <p>© 2026 BreatheIn</p>
             <p>BreatheIn не замінює професійну психологічну допомогу</p>
           </div>
@@ -1042,7 +1370,8 @@
       ];
       function getSquareKeyframes() {
         const side = squareBreathing.getBoundingClientRect().width || 170;
-        const border = parseFloat(getComputedStyle(squareBreathing).borderLeftWidth) || 2;
+        const border =
+          parseFloat(getComputedStyle(squareBreathing).borderLeftWidth) || 2;
         const offset = side / 2 - border / 2;
         const bottomLeft = `translate(-50%, -50%) translate(${-offset}px, ${offset}px)`;
         const topLeft = `translate(-50%, -50%) translate(${-offset}px, ${-offset}px)`;
@@ -1130,7 +1459,10 @@
 
         for (let index = 0; index < activeExercise.phases.length; index += 1) {
           phaseEndMs += activeExercise.phases[index].seconds * 1000;
-          if (cycleOffsetMs < phaseEndMs - (cycleNumber - 1) * cycleDurationMs) {
+          if (
+            cycleOffsetMs <
+            phaseEndMs - (cycleNumber - 1) * cycleDurationMs
+          ) {
             return { index, cycleNumber, phaseEndMs };
           }
         }
@@ -1148,7 +1480,8 @@
       }
 
       function applyPhaseVisual(phase) {
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+          return;
 
         if (activeExercise.name === "Квадратне дихання") return;
 
@@ -1211,10 +1544,7 @@
             activeExercise.name === "Квадратне дихання" && squareAnimation
               ? squareAnimation.currentTime
               : elapsedMilliseconds;
-          const phaseTime = Math.min(
-            phaseClock,
-            breathingSeconds * 1000 - 1,
-          );
+          const phaseTime = Math.min(phaseClock, breathingSeconds * 1000 - 1);
           const info = getPhaseAt(Math.max(0, phaseTime));
           if (
             info.index !== displayedPhaseIndex ||
@@ -1239,7 +1569,8 @@
           remainingSeconds = 0;
           updateTimer();
           exerciseControl.disabled = true;
-          exerciseMessage.textContent = "Вправу завершено. Дайте собі хвилину перепочити.";
+          exerciseMessage.textContent =
+            "Вправу завершено. Дайте собі хвилину перепочити.";
           timerMode = "default";
           isPaused = false;
           sessionCompleted = true;
@@ -1275,7 +1606,9 @@
         if (!exercise) return;
         if (
           mode === "calculator" &&
-          (!Number.isInteger(cycles) || cycles <= 0 || ![0, 60].includes(silence))
+          (!Number.isInteger(cycles) ||
+            cycles <= 0 ||
+            ![0, 60].includes(silence))
         ) {
           return;
         }
@@ -1302,7 +1635,10 @@
         silencePhaseShown = false;
         lastDisplayedSeconds = totalSeconds;
         moodButtons.forEach((button) => {
-          button.setAttribute("aria-pressed", String(button.dataset.mood === moodKey));
+          button.setAttribute(
+            "aria-pressed",
+            String(button.dataset.mood === moodKey),
+          );
         });
         remainingSeconds = totalSeconds;
         exerciseName.textContent = exercise.name;
@@ -1367,12 +1703,14 @@
           if (squareAnimation) squareAnimation.pause();
           pauseVisualAnimations();
           exerciseControl.textContent = "Продовжити";
-          exerciseMessage.textContent = "Вправу призупинено. Продовжуйте, коли будете готові.";
+          exerciseMessage.textContent =
+            "Вправу призупинено. Продовжуйте, коли будете готові.";
           return;
         }
         startTimer();
         if (isRunning) {
-          exerciseMessage.textContent = "Вправа триває. Дихайте у комфортному для вас темпі.";
+          exerciseMessage.textContent =
+            "Вправа триває. Дихайте у комфортному для вас темпі.";
         }
       });
     </script>
@@ -1384,12 +1722,18 @@
       aria-labelledby="successModalTitle"
       aria-describedby="successModalDescription"
     >
-      <div class="w-full max-w-md rounded-[20px] bg-white p-6 text-center shadow-xl sm:p-8">
-        <h2 id="successModalTitle" class="mb-3 text-2xl font-semibold text-[#1F3A4D]">
+      <div
+        class="w-full max-w-md rounded-[20px] bg-white p-6 text-center shadow-xl sm:p-8"
+      >
+        <h2
+          id="successModalTitle"
+          class="mb-3 text-2xl font-semibold text-[#1F3A4D]"
+        >
           Дякуємо!
         </h2>
         <p id="successModalDescription" class="mb-6 text-[#1F3A4D]">
-          Форма успішно пройшла клієнтську валідацію. Демонстрація успішного надсилання.
+          Форма успішно пройшла клієнтську валідацію. Демонстрація успішного
+          надсилання.
         </p>
         <button
           id="closeModalBtn"
@@ -1401,9 +1745,18 @@
       </div>
     </div>
     <!-- PLUGINS (CDN) -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"
+    ></script>
     <script>
       document.addEventListener("DOMContentLoaded", () => {
         new Swiper(".exercises-swiper", {
@@ -1417,6 +1770,11 @@
           pagination: {
             el: ".swiper-pagination",
             clickable: true,
+            bulletElement: "button",
+          },
+          a11y: {
+            enabled: true,
+            paginationBulletMessage: "Перейти до слайда {{index}}",
           },
           navigation: {
             nextEl: ".swiper-button-next",
@@ -1446,7 +1804,7 @@
         });
       });
     </script>
-    <script src="assets/js/validation.js"></script>
-    <script src="assets/js/widget.js"></script>
+    <script defer src="assets/js/validation.js"></script>
+    <script defer src="assets/js/widget.js"></script>
   </body>
 </html>

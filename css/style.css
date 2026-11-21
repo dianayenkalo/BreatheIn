@@ -818,6 +818,44 @@ img {
   color: var(--color-surface);
 }
 
+/* Swiper pagination */
+#gallery .swiper-pagination-bullet {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  opacity: 1;
+  cursor: pointer;
+}
+
+#gallery .swiper-pagination-bullet::before {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(
+    --swiper-pagination-bullet-inactive-color,
+    var(--swiper-pagination-color, var(--swiper-theme-color))
+  );
+  content: "";
+  opacity: var(--swiper-pagination-bullet-inactive-opacity, 0.2);
+}
+
+#gallery .swiper-pagination-bullet-active::before {
+  background: var(--swiper-pagination-color, var(--swiper-theme-color));
+  opacity: 1;
+}
+
+#gallery .swiper-pagination-bullet:focus-visible {
+  outline: 2px solid #2f6f9f;
+  outline-offset: 1px;
+}
+
 /* Media queries */
 @media (max-width: 980px) {
   .card-grid,
