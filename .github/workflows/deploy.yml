@@ -18,6 +18,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Install project dependencies
+        run: npm ci
+
+      - name: Build Tailwind CSS
+        run: npm run build:css
+
       - name: Install Vercel CLI
         run: npm install --global vercel@latest
 

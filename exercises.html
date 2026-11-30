@@ -6,15 +6,13 @@
     <title>Вправи — BreatheIn</title>
     <meta name="description" content="П’ять коротких дихальних вправ для спокою, зосередженості та зняття напруги." />
     <link rel="icon" href="assets/images/logo_1.webp" type="image/webp" />
+    <link rel="preload" href="data/data.json" as="fetch" crossorigin="anonymous" />
+    <script src="assets/js/theme.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="css/tailwind.min.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="assets/js/theme.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = { darkMode: "class" };
-    </script>
   </head>
   <body class="transition-colors duration-300">
     <a class="skip-link" href="#main">Перейти до змісту</a>
@@ -45,7 +43,13 @@
         <section class="services" aria-labelledby="page-title">
           <div class="container">
             <div class="section-heading"><h1 id="page-title">Дихальні вправи</h1><p class="section-description">Оберіть практику, яка відповідає вашому настрою та потребам.</p></div>
-            <ul class="card-grid service-grid" data-exercise-list="all" aria-busy="true"></ul>
+            <ul class="card-grid service-grid" data-exercise-list="all" aria-busy="true">
+              <li class="exercise-skeleton" aria-hidden="true"><article class="info-card service-card skeleton-card"><span class="icon-box skeleton-block skeleton-icon"></span><span class="skeleton-block skeleton-duration"></span><span class="skeleton-block skeleton-title"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-button"></span></article></li>
+              <li class="exercise-skeleton" aria-hidden="true"><article class="info-card service-card skeleton-card"><span class="icon-box skeleton-block skeleton-icon"></span><span class="skeleton-block skeleton-duration"></span><span class="skeleton-block skeleton-title"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-button"></span></article></li>
+              <li class="exercise-skeleton" aria-hidden="true"><article class="info-card service-card skeleton-card"><span class="icon-box skeleton-block skeleton-icon"></span><span class="skeleton-block skeleton-duration"></span><span class="skeleton-block skeleton-title"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-button"></span></article></li>
+              <li class="exercise-skeleton" aria-hidden="true"><article class="info-card service-card skeleton-card"><span class="icon-box skeleton-block skeleton-icon"></span><span class="skeleton-block skeleton-duration"></span><span class="skeleton-block skeleton-title"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-button"></span></article></li>
+              <li class="exercise-skeleton" aria-hidden="true"><article class="info-card service-card skeleton-card"><span class="icon-box skeleton-block skeleton-icon"></span><span class="skeleton-block skeleton-duration"></span><span class="skeleton-block skeleton-title"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-copy"></span><span class="skeleton-block skeleton-copy skeleton-copy-short"></span><span class="skeleton-block skeleton-button"></span></article></li>
+            </ul>
           </div>
         </section>
         <section class="features" aria-labelledby="create-title"><div class="container text-center"><h2 id="create-title">Не знайшли свою? Створіть власну</h2><p class="mt-3 text-[#5B7285]">Налаштуйте тривалість, мету та інтенсивність практики.</p><a class="button button-primary mt-6" href="breathing.html#builder">Створити власну вправу</a></div></section>

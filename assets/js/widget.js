@@ -430,11 +430,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     exerciseLink.setAttribute("aria-label", `Перейти до вправи: ${exercise.name}`);
     exerciseLink.classList.add(
       "text-[#2F6F9F]",
+      "dark:text-sky-300",
       "underline",
       "hover:text-[#245A82]",
+      "dark:hover:text-sky-200",
       "focus:outline-none",
       "focus:ring-2",
       "focus:ring-[#2F6F9F]",
+      "dark:focus:ring-sky-300",
       "rounded",
     );
     exerciseLink.addEventListener("click", () => {
