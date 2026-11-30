@@ -9,7 +9,8 @@
     <script src="assets/js/theme.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all';this.onload=null" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" /></noscript>
     <link rel="stylesheet" href="css/tailwind.min.css" />
     <link rel="stylesheet" href="css/style.css" />
     <script defer src="assets/js/widget.js"></script>
@@ -58,13 +59,13 @@
               <li><button type="button" class="mood-card" data-mood="sad" aria-pressed="false">Сум</button></li>
               <li><button type="button" class="mood-card" data-mood="calm" aria-pressed="false">Спокій</button></li>
             </ul>
-            <div id="timer-card" class="exercise-panel scroll-mt-[120px]" aria-labelledby="exercise-name">
+            <div id="timer-card" class="exercise-panel scroll-mt-[120px]" role="group" aria-labelledby="exercise-name">
               <div class="exercise-body">
                 <h2 id="exercise-name" class="exercise-name">Дихальні вправи для спокою</h2>
                 <p id="exercise-message" class="exercise-message" aria-live="polite">Оберіть свій стан або готову вправу.</p>
                 <p id="exercise-phase" class="min-h-6 font-medium text-[#2F6F9F]" aria-live="polite"></p>
                 <p id="cycle-progress" class="min-h-6 text-sm text-[#5B7285] dark:text-slate-300" aria-live="polite"></p>
-                <div class="relative flex h-[170px] w-[170px] items-center justify-center" aria-label="Візуальний ритм дихання">
+                <div class="relative flex h-[170px] w-[170px] items-center justify-center" role="img" aria-label="Візуальний ритм дихання">
                   <div id="breathing-circle" class="breathing-circle scale-90 transition-transform ease-in-out" aria-hidden="true"></div>
                   <div id="square-breathing" class="relative hidden h-[130px] w-[130px] border-2 border-[#2F6F9F] lg:h-[170px] lg:w-[170px] dark:border-sky-300" aria-hidden="true"><span id="square-dot" class="absolute left-1/2 top-1/2 block h-4 w-4 rounded-full bg-[#8FD1C2]"></span></div>
                 </div>
