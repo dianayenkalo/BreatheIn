@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="uk" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дихання — BreatheIn</title>
+    <meta name="description" content="Оберіть настрій, почніть дихальну вправу або підберіть практику за власними параметрами." />
+    <link rel="icon" href="assets/images/logo_1.webp" type="image/webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="assets/js/theme.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <script defer src="assets/js/widget.js"></script>
+  </head>
+  <body class="transition-colors duration-300">
+    <a class="skip-link" href="#main">Перейти до змісту</a>
+    <div class="page-shell">
+      <header class="header">
+        <div class="header-inner container">
+          <a href="index.html" aria-label="BreatheIn — головна сторінка" class="logo rounded-lg focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:outline-none"><img src="assets/images/logo_1.webp" alt="BreatheIn" width="1024" height="1024" class="logo-img h-11 w-auto md:h-16" /></a>
+          <nav aria-label="Головна навігація" class="main-nav"><ul class="nav-list flex items-center gap-8 text-[15px] font-medium text-[#5B7285]">
+            <li><a href="index.html">Головна</a></li><li><a href="breathing.html" aria-current="page">Дихання</a></li><li><a href="exercises.html">Вправи</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="support.html">Підтримка</a></li>
+          </ul></nav>
+          <a href="breathing.html#builder" class="button button-primary hidden md:inline-flex">Підібрати вправу</a>
+          <button id="themeToggle" type="button" class="theme-toggle hidden h-11 w-11 md:inline-flex" aria-label="Перемкнути тему" aria-pressed="false">
+            <svg class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.7A8.5 8.5 0 0 1 8.3 3.8 8.5 8.5 0 1 0 20.2 15.7Z" /></svg>
+            <svg class="hidden h-5 w-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+          </button>
+          <details class="relative md:hidden">
+            <summary aria-label="Відкрити меню" class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg text-[#2F6F9F] [&::-webkit-details-marker]:hidden"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg></summary>
+            <nav aria-label="Мобільна навігація" class="absolute right-0 top-full z-20 mt-2 min-w-56 rounded-xl border border-[#DCE8F0] bg-white p-3 shadow-lg dark:bg-slate-800">
+              <ul class="flex flex-col gap-2 font-medium text-[#1F3A4D] dark:text-slate-100">
+                <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="index.html">Головна</a></li>
+                <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="breathing.html" aria-current="page">Дихання</a></li>
+                <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="exercises.html">Вправи</a></li>
+                <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="gallery.html">Галерея</a></li>
+                <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="support.html">Підтримка</a></li>
+              </ul>
+              <button id="themeToggleMobile" type="button" class="theme-toggle mt-3 min-h-11 w-full" aria-label="Перемкнути тему" aria-pressed="false">
+                <svg class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.7A8.5 8.5 0 0 1 8.3 3.8 8.5 8.5 0 1 0 20.2 15.7Z" /></svg>
+                <svg class="hidden h-5 w-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+              </button>
+              <a class="button button-primary mt-3 w-full" href="breathing.html#builder">Підібрати вправу</a>
+            </nav>
+          </details>
+        </div>
+      </header>
+      <main id="main">
+        <section id="steps" class="mood-section scroll-mt-24" aria-labelledby="page-title">
+          <div class="container mb-10"><div class="section-heading"><h1 id="page-title">Знайдіть свій ритм</h1><p class="section-description">Оберіть настрій — і почніть коротку дихальну вправу.</p></div></div>
+          <div class="mood-layout container">
+            <ul class="mood-grid" aria-label="Вибір настрою">
+              <li><button type="button" class="mood-card" data-mood="anxiety" aria-pressed="false">Тривога</button></li>
+              <li><button type="button" class="mood-card" data-mood="tired" aria-pressed="false">Втома</button></li>
+              <li><button type="button" class="mood-card" data-mood="irritated" aria-pressed="false">Роздратування</button></li>
+              <li><button type="button" class="mood-card" data-mood="sad" aria-pressed="false">Сум</button></li>
+              <li><button type="button" class="mood-card" data-mood="calm" aria-pressed="false">Спокій</button></li>
+            </ul>
+            <div id="timer-card" class="exercise-panel scroll-mt-[120px]" aria-labelledby="exercise-name">
+              <div class="exercise-body">
+                <h2 id="exercise-name" class="exercise-name">Дихальні вправи для спокою</h2>
+                <p id="exercise-message" class="exercise-message" aria-live="polite">Оберіть свій стан або готову вправу.</p>
+                <p id="exercise-phase" class="min-h-6 font-medium text-[#2F6F9F]" aria-live="polite"></p>
+                <p id="cycle-progress" class="text-sm text-[#5B7285]" aria-live="polite"></p>
+                <div class="relative flex h-[170px] w-[170px] items-center justify-center" aria-label="Візуальний ритм дихання">
+                  <div id="breathing-circle" class="breathing-circle scale-90 transition-transform ease-in-out" aria-hidden="true"></div>
+                  <div id="square-breathing" class="relative hidden h-[130px] w-[130px] border-2 border-[#2F6F9F] lg:h-[170px] lg:w-[170px] dark:border-sky-300" aria-hidden="true"><span id="square-dot" class="absolute left-1/2 top-1/2 block h-4 w-4 rounded-full bg-[#8FD1C2]"></span></div>
+                </div>
+                <p id="exercise-hint" class="hidden max-w-xs text-center text-sm text-[#5B7285]">Поклади руку на живіт, відчуй, як він піднімається.</p>
+                <time id="timer" class="timer" datetime="PT1M" role="timer">01:00</time>
+                <button type="button" class="button button-secondary" id="timer-start" disabled>Почати</button>
+              </div>
+            </div>
+            <a class="button button-primary" href="exercises.html">Або оберіть готову вправу</a>
+          </div>
+        </section>
+
+        <section id="builder" class="bg-white scroll-mt-24 dark:bg-slate-900" aria-labelledby="widget-title">
+          <div class="mx-auto max-w-[1200px] px-4 py-16">
+            <div class="mb-10 text-center"><h2 id="widget-title" class="text-3xl font-semibold text-[#1F3A4D] dark:text-slate-100">Підбери свою вправу</h2><p class="mt-3 text-[#5B7285] dark:text-slate-300">Налаштуй параметри, і ми підкажемо вправу та розклад практики.</p></div>
+            <div class="mx-auto max-w-[720px] rounded-[20px] bg-white p-6 shadow-[0_8px_24px_rgba(47,111,159,0.10)] dark:bg-slate-800">
+              <div class="space-y-6">
+                <div><label for="duration-minutes" class="mb-2 block font-medium text-[#1F3A4D]">Тривалість вправи, хвилин (1–10)</label><input type="number" id="duration-minutes" min="1" max="10" step="0.1" inputmode="decimal" aria-describedby="error-duration" aria-invalid="false" class="w-full rounded-lg border border-[#8FD1C2] px-4 py-3 text-[#1F3A4D] focus:border-[#2F6F9F] focus:ring-2 focus:ring-[#2F6F9F] dark:bg-slate-700 dark:text-slate-100" /><p id="error-duration" class="hidden text-red-700 dark:text-red-300"></p></div>
+                <div><label for="goal-select" class="mb-2 block font-medium text-[#1F3A4D]">Мета</label><select id="goal-select" class="w-full rounded-lg border border-[#8FD1C2] bg-white px-4 py-3 text-[#1F3A4D] focus:border-[#2F6F9F] focus:ring-2 focus:ring-[#2F6F9F] dark:bg-slate-700 dark:text-slate-100"><option value="calm">Заспокоїтись</option><option value="focus">Зосередитись</option><option value="release">Зняти напругу</option></select></div>
+                <div><div class="mb-2 flex items-center justify-between gap-4"><label for="stress-level" class="font-medium text-[#1F3A4D]">Рівень стресу</label><span id="stress-value" class="font-medium text-[#1F3A4D]">5</span></div><input type="range" id="stress-level" min="1" max="10" value="5" class="w-full accent-[#2F6F9F] focus:border-[#2F6F9F] focus:ring-2 focus:ring-[#2F6F9F] dark:accent-[#8FD1C2]" /></div>
+                <div class="flex items-center gap-3"><input type="checkbox" id="silence-opt" class="h-5 w-5 rounded border-[#8FD1C2] accent-[#2F6F9F] focus:border-[#2F6F9F] focus:ring-2 focus:ring-[#2F6F9F] dark:accent-[#8FD1C2]" /><label for="silence-opt" class="text-[#1F3A4D]">Додати хвилину тиші в кінці</label></div>
+                <div id="widget-result" aria-live="polite" aria-atomic="true" class="space-y-3 rounded-lg bg-[#F4F9FC] p-4 text-[#1F3A4D] dark:bg-slate-700 dark:text-slate-100">
+                  <p id="widget-placeholder" class="text-[#5B7285]">Заповніть параметри вище, і тут з'явиться підібрана вправа</p>
+                  <p class="flex flex-wrap justify-between gap-2"><span>Вправа</span><span id="result-exercise">—</span></p>
+                  <p class="flex flex-wrap justify-between gap-2"><span>Кількість циклів</span><span id="result-cycles">—</span></p>
+                  <p class="flex flex-wrap justify-between gap-2"><span>Час сесії</span><span id="result-session">—</span></p>
+                  <p class="flex flex-wrap justify-between gap-2"><span>Сесій на день</span><span id="result-sessions-day">—</span></p>
+                  <p class="flex flex-wrap justify-between gap-2"><span>Загальний час за день</span><span id="result-total">—</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <section class="consultation" aria-labelledby="support-cta-title"><div class="container"><div class="cta-inner"><div class="cta-copy"><h2 id="support-cta-title">Потрібна підтримка фахівця?</h2></div><a class="button" href="support.html#form">Отримати підтримку</a></div></div></section>
+      <footer class="footer"><div class="container"><div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" aria-label="BreatheIn — головна сторінка"><img src="assets/images/logo_1.webp" alt="BreatheIn" width="1024" height="1024" loading="lazy" class="h-14 w-auto" /></a><p class="mt-4 max-w-xs text-sm">Анонімна психологічна самодопомога з короткими дихальними вправами.</p></div>
+        <nav class="footer-column" aria-label="Навігація"><h2>Навігація</h2><ul><li><a href="index.html">Головна</a></li><li><a href="breathing.html">Дихання</a></li><li><a href="exercises.html">Вправи</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="support.html">Підтримка</a></li></ul></nav>
+        <div class="footer-column"><h2>Підтримка</h2><a href="support.html#form">Отримати підтримку</a></div>
+      </div><div class="footer-bottom"><p>© 2026 BreatheIn</p><p>BreatheIn не замінює професійну психологічну допомогу</p></div></div></footer>
+    </div>
+  </body>
+</html>

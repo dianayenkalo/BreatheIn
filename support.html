@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="uk" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Підтримка — BreatheIn</title>
+    <meta name="description" content="Зв’яжіться з командою BreatheIn та ознайомтеся з політикою конфіденційності." />
+    <link rel="icon" href="assets/images/logo_1.webp" type="image/webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="assets/js/theme.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <script defer src="assets/js/validation.js"></script>
+  </head>
+  <body class="transition-colors duration-300">
+    <a class="skip-link" href="#main">Перейти до змісту</a>
+    <div class="page-shell">
+      <header class="header"><div class="header-inner container">
+        <a href="index.html" aria-label="BreatheIn — головна сторінка" class="logo rounded-lg focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:outline-none"><img src="assets/images/logo_1.webp" alt="BreatheIn" width="1024" height="1024" class="logo-img h-11 w-auto md:h-16" /></a>
+        <nav aria-label="Головна навігація" class="main-nav"><ul class="nav-list flex items-center gap-8 text-[15px] font-medium text-[#5B7285]"><li><a href="index.html">Головна</a></li><li><a href="breathing.html">Дихання</a></li><li><a href="exercises.html">Вправи</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="support.html" aria-current="page">Підтримка</a></li></ul></nav>
+        <a href="breathing.html#builder" class="button button-primary hidden md:inline-flex">Підібрати вправу</a>
+        <button id="themeToggle" type="button" class="theme-toggle hidden h-11 w-11 md:inline-flex" aria-label="Перемкнути тему" aria-pressed="false">
+          <svg class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.7A8.5 8.5 0 0 1 8.3 3.8 8.5 8.5 0 1 0 20.2 15.7Z" /></svg>
+          <svg class="hidden h-5 w-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+        </button>
+        <details class="relative md:hidden">
+          <summary aria-label="Відкрити меню" class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-lg text-[#2F6F9F] [&::-webkit-details-marker]:hidden"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg></summary>
+          <nav aria-label="Мобільна навігація" class="absolute right-0 top-full z-20 mt-2 min-w-56 rounded-xl border border-[#DCE8F0] bg-white p-3 shadow-lg dark:bg-slate-800">
+            <ul class="flex flex-col gap-2 font-medium text-[#1F3A4D] dark:text-slate-100">
+              <li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="index.html">Головна</a></li><li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="breathing.html">Дихання</a></li><li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="exercises.html">Вправи</a></li><li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="gallery.html">Галерея</a></li><li><a class="flex min-h-11 items-center rounded-lg px-3 hover:bg-[#F4F9FC] dark:hover:bg-slate-700" href="support.html" aria-current="page">Підтримка</a></li>
+            </ul>
+            <button id="themeToggleMobile" type="button" class="theme-toggle mt-3 min-h-11 w-full" aria-label="Перемкнути тему" aria-pressed="false">
+              <svg class="h-5 w-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.7A8.5 8.5 0 0 1 8.3 3.8 8.5 8.5 0 1 0 20.2 15.7Z" /></svg>
+              <svg class="hidden h-5 w-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+            </button>
+            <a class="button button-primary mt-3 w-full" href="breathing.html#builder">Підібрати вправу</a>
+          </nav>
+        </details>
+      </div></header>
+      <main id="main">
+        <section class="consultation" aria-labelledby="page-title">
+          <div class="consultation-shell container">
+            <div class="section-heading"><h1 id="page-title">Підтримка</h1><p class="section-description">Маєте запитання, потребуєте консультації чи хочете поділитися пропозицією? Напишіть нам.</p></div>
+            <div class="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+              <div class="form-wrapper h-full scroll-mt-28">
+                <h2 class="mb-6 text-2xl font-semibold text-[#1F3A4D] dark:text-slate-100">Форма зворотного зв’язку</h2>
+                <form id="form" class="contact-form" novalidate>
+                  <div class="field"><label for="username">Ім’я</label><input id="username" name="username" type="text" autocomplete="name" aria-describedby="nameError" aria-invalid="false" class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2 dark:bg-slate-700 dark:!text-slate-100" /><p id="nameError" class="hidden text-sm text-red-700 dark:text-red-300" role="alert"></p></div>
+                  <div class="field"><label for="email">Емейл</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError" aria-invalid="false" class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2 dark:bg-slate-700 dark:!text-slate-100" /><p id="emailError" class="hidden text-sm text-red-700 dark:text-red-300" role="alert"></p></div>
+                  <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phoneError" aria-invalid="false" class="!min-h-[44px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2 dark:bg-slate-700 dark:!text-slate-100" /><p id="phoneError" class="hidden text-sm text-red-700 dark:text-red-300" role="alert"></p></div>
+                  <div class="field justify-center"><label class="checkbox-row flex min-h-[44px] w-full cursor-pointer items-center gap-3 rounded-xl p-2 text-sm !font-medium !text-[#1F3A4D] dark:!text-slate-100" for="agreement"><input id="agreement" name="agreement" type="checkbox" aria-describedby="agreementError" aria-invalid="false" class="!h-5 !min-h-0 !w-5 !shrink-0 !p-0 accent-[#2F6F9F] focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2 dark:accent-[#8FD1C2]" /><span>Я погоджуюсь з політикою конфіденційності</span></label><p id="agreementError" class="hidden text-sm text-red-700 dark:text-red-300" role="alert"></p></div>
+                  <div class="field col-span-full"><label for="message">Повідомлення</label><textarea id="message" name="message" rows="4" aria-describedby="messageError" aria-invalid="false" class="!min-h-[96px] !rounded-[12px] !border-[#DCE8F0] !text-[#1F3A4D] transition-colors duration-200 hover:!border-[#2F6F9F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2 dark:bg-slate-700 dark:!text-slate-100"></textarea><p id="messageError" class="hidden text-sm text-red-700 dark:text-red-300" role="alert"></p></div>
+                  <button type="submit" class="button button-primary col-span-full min-h-[44px] w-full rounded-full bg-[#2F6F9F] transition-colors duration-200 hover:bg-[#245A82] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2">Надіслати</button>
+                </form>
+              </div>
+              <figure class="m-0 flex h-full flex-col"><div class="aspect-[4/3] w-full flex-1 overflow-hidden rounded-[20px] shadow-[0_8px_24px_rgba(47,111,159,0.10)] lg:aspect-auto lg:min-h-0"><iframe class="h-full w-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1616.5336240285098!2d23.986607763540476!3d49.819246444756175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae79dc43616a5%3A0x5633b744decfde4e!2zNyDQv9GB0LjRhdC-0L3QtdCy0YDQvtC70L7Qs9GW0YfQvdC1INCy0ZbQtNC00ZbQu9C10L3QvdGPINCa0J3QnyDQm9Ce0KAg0JvQntCa0J_Qmw!5e0!3m2!1suk!2sua!4v1793656669503!5m2!1suk!2sua" title="Карта: розташування відділення, Львів" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption class="mt-2 text-sm text-[#5B7285]">Ми на карті Львова</figcaption></figure>
+            </div>
+          </div>
+        </section>
+        <section class="features" aria-labelledby="privacy-title"><div class="container max-w-[900px]"><h2 id="privacy-title" class="text-3xl font-semibold text-[#1F3A4D] dark:text-slate-100">Політика конфіденційності</h2><div class="mt-5 space-y-4 text-[#5B7285] dark:text-slate-300"><p>Ми поважаємо вашу приватність. BreatheIn не вимагає реєстрації, а виконання дихальних вправ відбувається у вашому браузері.</p><p>Не надсилайте через форму інформацію, якою не хочете ділитися. BreatheIn не замінює професійну психологічну допомогу.</p></div></div></section>
+      </main>
+      <footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" aria-label="BreatheIn — головна сторінка"><img src="assets/images/logo_1.webp" alt="BreatheIn" width="1024" height="1024" loading="lazy" class="h-14 w-auto" /></a><p class="mt-4 max-w-xs text-sm">Анонімна психологічна самодопомога з короткими дихальними вправами.</p></div><nav class="footer-column" aria-label="Навігація"><h2>Навігація</h2><ul><li><a href="index.html">Головна</a></li><li><a href="breathing.html">Дихання</a></li><li><a href="exercises.html">Вправи</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="support.html">Підтримка</a></li></ul></nav><div class="footer-column"><h2>Підтримка</h2><a href="support.html#form">Отримати підтримку</a></div></div><div class="footer-bottom"><p>© 2026 BreatheIn</p><p>BreatheIn не замінює професійну психологічну допомогу</p></div></div></footer>
+    </div>
+    <div id="successModal" class="hidden fixed inset-0 z-[1000] flex items-center justify-center bg-[#1F3A4D]/60 p-4" role="dialog" aria-modal="true" aria-labelledby="successModalTitle" aria-describedby="successModalDescription">
+      <div class="w-full max-w-md rounded-[20px] bg-white p-6 text-center shadow-xl sm:p-8 dark:bg-slate-800"><h2 id="successModalTitle" class="mb-3 text-2xl font-semibold text-[#1F3A4D] dark:text-slate-100">Дякуємо!</h2><p id="successModalDescription" class="mb-6 text-[#1F3A4D] dark:text-slate-100">Ваше повідомлення надіслано.</p><button id="closeModalBtn" type="button" class="min-h-[44px] rounded-full bg-[#2F6F9F] px-6 py-3 font-semibold text-white transition-colors duration-200 hover:bg-[#245A82] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F9F] focus-visible:ring-offset-2">Закрити</button></div>
+    </div>
+  </body>
+</html>

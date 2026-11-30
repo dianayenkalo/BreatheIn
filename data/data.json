@@ -1,0 +1,116 @@
+[
+  {
+    "id": "478",
+    "title": "Дихання 4-7-8",
+    "duration": 57,
+    "description": "Зробіть вдих на 4 рахунки, затримайте дихання на 7 і повільно видихніть на 8.",
+    "summary": "Допомагає знизити тривогу та повернути спокій.",
+    "suitableFor": "зниження тривоги та підготовки до відпочинку.",
+    "icon": "assets/icons/breathing.webp",
+    "moodId": "anxiety",
+    "moodLabel": "Тривога",
+    "cycleDuration": 19,
+    "calculatorMinutes": 1,
+    "calculator": {
+      "goal": "calm",
+      "stressLevel": 8,
+      "cycles": 3
+    },
+    "phases": [
+      { "label": "Вдих", "seconds": 4, "animation": "inhale" },
+      { "label": "Затримай", "seconds": 7, "animation": "hold" },
+      { "label": "Видих", "seconds": 8, "animation": "exhale" }
+    ]
+  },
+  {
+    "id": "box",
+    "title": "Квадратне дихання",
+    "duration": 80,
+    "description": "Вдих, пауза, видих і ще одна пауза — кожен етап триває чотири рахунки.",
+    "summary": "Рівний ритм допомагає зосередитись.",
+    "suitableFor": "зосередженості та відновлення рівного ритму.",
+    "icon": "assets/icons/breathing.webp",
+    "moodId": "tired",
+    "moodLabel": "Втома",
+    "cycleDuration": 16,
+    "calculatorMinutes": 1.4,
+    "calculator": {
+      "goal": "focus",
+      "stressLevel": 5,
+      "cycles": 5
+    },
+    "phases": [
+      { "label": "Вдих", "seconds": 4, "position": "top-left" },
+      { "label": "Пауза", "seconds": 4, "position": "top-right" },
+      { "label": "Видих", "seconds": 4, "position": "bottom-right" },
+      { "label": "Пауза", "seconds": 4, "position": "bottom-left" }
+    ]
+  },
+  {
+    "id": "longexhale",
+    "title": "Довгий видих",
+    "duration": 60,
+    "description": "Вдихайте м’яко, а видихайте повільно й удвічі довше.",
+    "summary": "М’яко знімає напругу й роздратування.",
+    "suitableFor": "зняття напруги та роздратування.",
+    "icon": "assets/icons/support.webp",
+    "moodId": "irritated",
+    "moodLabel": "Роздратування",
+    "cycleDuration": 12,
+    "calculatorMinutes": 1,
+    "calculator": {
+      "goal": "release",
+      "stressLevel": 7,
+      "cycles": 5
+    },
+    "phases": [
+      { "label": "Вдих", "seconds": 4, "animation": "inhale" },
+      { "label": "Видих", "seconds": 8, "animation": "exhale" }
+    ]
+  },
+  {
+    "id": "belly",
+    "title": "Дихання животом",
+    "duration": 90,
+    "description": "Покладіть руку на живіт і відчуйте, як він м’яко підіймається та опускається.",
+    "summary": "Допомагає розслабити тіло та повернути увагу до дихання.",
+    "suitableFor": "розслаблення тіла та спокійного відновлення.",
+    "icon": "assets/icons/breathing.webp",
+    "moodId": "sad",
+    "moodLabel": "Сум",
+    "cycleDuration": 10,
+    "calculatorMinutes": 1.5,
+    "calculator": {
+      "goal": "calm",
+      "stressLevel": 4,
+      "cycles": 9
+    },
+    "hint": true,
+    "phases": [
+      { "label": "Вдих", "seconds": 4, "animation": "inhale" },
+      { "label": "Видих", "seconds": 6, "animation": "exhale" }
+    ]
+  },
+  {
+    "id": "calm",
+    "title": "Хвилина спокою",
+    "duration": 60,
+    "description": "Зосередьтеся на природному вдиху й видиху, не змінюючи темп силоміць.",
+    "summary": "Нагода зосередитися на спокійному, природному диханні.",
+    "suitableFor": "підтримки приємного стану та щоденної паузи.",
+    "icon": "assets/icons/support.webp",
+    "moodId": "calm",
+    "moodLabel": "Спокій",
+    "cycleDuration": 10,
+    "calculatorMinutes": 1,
+    "calculator": {
+      "goal": "calm",
+      "stressLevel": 2,
+      "cycles": 6
+    },
+    "phases": [
+      { "label": "Вдихни спокій", "seconds": 4, "animation": "inhale" },
+      { "label": "Видихни напругу", "seconds": 6, "animation": "exhale" }
+    ]
+  }
+]

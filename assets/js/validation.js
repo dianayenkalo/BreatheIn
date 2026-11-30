@@ -2,7 +2,7 @@
   const REGEX_EMAIL = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
   const REGEX_PHONE = /^\+380\d{9}$/;
 
-  const feedbackForm = document.getElementById("feedbackForm");
+  const feedbackForm = document.getElementById("form");
 
   if (feedbackForm) {
     const username = document.getElementById("username");
@@ -17,6 +17,8 @@
     const messageError = document.getElementById("messageError");
     const agreementError = document.getElementById("agreementError");
     const successModal = document.getElementById("successModal");
+    const successModalTitle = document.getElementById("successModalTitle");
+    const successModalDescription = document.getElementById("successModalDescription");
     const closeModalBtn = document.getElementById("closeModalBtn");
     const submitButton = feedbackForm.querySelector('button[type="submit"]');
 
@@ -170,8 +172,10 @@
       });
     }
 
-    function openSuccessModal() {
+    function openSuccessModal(name, emailAddress) {
       isModalOpen = true;
+      successModalTitle.textContent = `Дякуємо, ${name}!`;
+      successModalDescription.textContent = `Ваше повідомлення надіслано. Ми зв'яжемось з вами на ${emailAddress} найближчим часом.`;
       successModal.classList.remove("hidden");
       closeModalBtn.focus();
     }
@@ -245,9 +249,11 @@
         return;
       }
 
+      const submittedName = username.value.trim();
+      const submittedEmail = email.value.trim();
       feedbackForm.reset();
       resetValidationUI();
-      openSuccessModal();
+      openSuccessModal(submittedName, submittedEmail);
     });
   }
 })();
